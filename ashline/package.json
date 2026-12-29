@@ -1,0 +1,22 @@
+{
+  "name": "ashline",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ASHLINE - an original first-person arena shooter built with Three.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/*.test.js",
+    "smoke": "node tools/smoke.cjs"
+  },
+  "dependencies": {
+    "@fontsource/saira-extra-condensed": "^6.0.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

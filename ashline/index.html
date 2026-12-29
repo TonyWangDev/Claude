@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ASHLINE</title>
+  <meta name="claude:search" content="ASHLINE is an original first-person arena shooter that runs in the browser. Pick a class and mode, then fight bots across a salt works on a black-sand coast: sprint, slide, aim, earn streaks. Realistic 3D with a dusk look; plays with mouse and keyboard, gamepad or touch. Also called an FPS, a military shooter or a team deathmatch game." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <link rel="stylesheet" href="./src/ui/style.css" />
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="hud" class="off">
+    <canvas id="over"></canvas>
+    <div id="map"><canvas id="mini" width="320" height="320"></canvas></div>
+    <div id="scores"><div id="sA"><b>0</b><i></i></div><div id="clock"><span id="mode"></span><b>10:00</b></div><div id="sB"><b>0</b><i></i></div></div>
+    <div id="feed"></div>
+    <div id="banner"></div>
+    <div id="pts"><div id="tot"></div><div id="medals"></div></div>
+    <div id="hint"></div>
+    <div id="death"></div>
+    <div id="count"></div>
+    <div id="streaks"></div>
+    <div id="ammo"><div id="eq"></div><div class="n"><b id="mag">30</b><span id="res">120</span></div><div id="gun"></div><div id="field"><i></i></div></div>
+    <div id="hp"><i></i><em></em></div>
+    <div id="touch">
+      <div id="look"></div><div id="pad"><div id="nub"></div></div>
+      <button data-k="fire" class="big" style="right:96px;bottom:96px">Fire</button><button data-k="ads" style="right:26px;bottom:190px">Aim</button><button data-k="jump" style="right:20px;bottom:104px">Jump</button><button data-k="crouch" style="right:96px;bottom:20px">Slide</button><button data-k="reload" style="right:206px;bottom:52px">Reload</button><button data-k="swap" style="right:26px;bottom:26px">Swap</button><button data-k="melee" class="sm" style="right:186px;bottom:128px">Melee</button><button data-k="lethal" class="sm" style="right:104px;bottom:214px">Lethal</button><button data-k="tactical" class="sm" style="right:166px;bottom:194px">Tac</button><button data-k="field" class="sm" style="left:214px;bottom:28px">Field</button>
+    </div>
+    <button id="tpause" aria-label="Pause">II</button>
+  </div>
+  <div id="board" class="off"></div>
+  <main id="menu" class="off"></main>
+  <section id="load"><h1>ASHLINE</h1><div id="bar"><i></i></div><p id="status">Waking up the coast</p></section>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

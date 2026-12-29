@@ -65,3 +65,5 @@ Font License. No other external assets are used; all brands shown are fictional.
 ![Hoshi Hotel sky deck](docs/skydeck.png)
 ![Dense fog](docs/fog.png)
 ![Metro plaza](docs/metro-plaza.png)
+
+This repository also holds [**ASHLINE**](ashline/README.md), an original browser first-person shooter, in `ashline/`.
